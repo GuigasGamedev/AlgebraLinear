@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_math",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_math",
+  "parent":{"name":"AlgebraLinear","path":"AlgebraLinear.yyp",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

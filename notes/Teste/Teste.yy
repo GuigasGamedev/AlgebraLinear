@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"Teste",
+  "name":"Teste",
+  "parent":{
+    "name":"AlgebraLinear",
+    "path":"AlgebraLinear.yyp",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
