@@ -19,7 +19,6 @@
   },
   "name":"AlgebraLinear",
   "resources":[
-    {"id":{"name":"Teste","path":"notes/Teste/Teste.yy",},},
     {"id":{"name":"obj_asteroide","path":"objects/obj_asteroide/obj_asteroide.yy",},},
     {"id":{"name":"obj_controle","path":"objects/obj_controle/obj_controle.yy",},},
     {"id":{"name":"obj_nave","path":"objects/obj_nave/obj_nave.yy",},},
